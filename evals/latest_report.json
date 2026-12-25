@@ -1,0 +1,461 @@
+{
+  "total": 50,
+  "intent_accuracy": 100,
+  "retrieval_accuracy": 86,
+  "p95_uncached_ms": 5485,
+  "p95_cached_ms": 399,
+  "latency_reduction_pct": 92.73,
+  "timestamp": "2026-12-25T06:23:41.082Z",
+  "results": [
+    {
+      "id": "tc_001",
+      "query": "How does pLimit in index.js enforce concurrency limits for pending async tasks?",
+      "expected_intent": "code_qa",
+      "actual_intent": "code_qa",
+      "uncached_latency_ms": 1670,
+      "cached_latency_ms": 374,
+      "cache_hit": true
+    },
+    {
+      "id": "tc_002",
+      "query": "Can you explain how activeCount and pendingCount are managed in index.js?",
+      "expected_intent": "code_qa",
+      "actual_intent": "code_qa",
+      "uncached_latency_ms": 1698,
+      "cached_latency_ms": 302,
+      "cache_hit": true
+    },
+    {
+      "id": "tc_003",
+      "query": "What TypeScript types and export definitions are declared in index.d.ts?",
+      "expected_intent": "code_qa",
+      "actual_intent": "code_qa",
+      "uncached_latency_ms": 1963,
+      "cached_latency_ms": 387,
+      "cache_hit": true
+    },
+    {
+      "id": "tc_004",
+      "query": "How do I install and basic-use p-limit according to readme.md?",
+      "expected_intent": "code_qa",
+      "actual_intent": "code_qa",
+      "uncached_latency_ms": 4405,
+      "cached_latency_ms": 414,
+      "cache_hit": true
+    },
+    {
+      "id": "tc_005",
+      "query": "What concurrency throttling recipes and advanced patterns are shown in recipes.md?",
+      "expected_intent": "code_qa",
+      "actual_intent": "code_qa",
+      "uncached_latency_ms": 3294,
+      "cached_latency_ms": 352,
+      "cache_hit": true
+    },
+    {
+      "id": "tc_006",
+      "query": "Can you inspect test.js to see how concurrency edge cases and queue rejections are tested?",
+      "expected_intent": "code_qa",
+      "actual_intent": "code_qa",
+      "uncached_latency_ms": 1488,
+      "cached_latency_ms": 322,
+      "cache_hit": true
+    },
+    {
+      "id": "tc_007",
+      "query": "Explain how queue prioritization works in index.js when queueClass or custom options are passed.",
+      "expected_intent": "code_qa",
+      "actual_intent": "code_qa",
+      "uncached_latency_ms": 1427,
+      "cached_latency_ms": 335,
+      "cache_hit": true
+    },
+    {
+      "id": "tc_008",
+      "query": "What does the clearQueue method do in index.js?",
+      "expected_intent": "code_qa",
+      "actual_intent": "code_qa",
+      "uncached_latency_ms": 4380,
+      "cached_latency_ms": 363,
+      "cache_hit": true
+    },
+    {
+      "id": "tc_009",
+      "query": "How are synchronous vs asynchronous error handling and rejection propagation handled in index.js?",
+      "expected_intent": "code_qa",
+      "actual_intent": "code_qa",
+      "uncached_latency_ms": 1621,
+      "cached_latency_ms": 300,
+      "cache_hit": true
+    },
+    {
+      "id": "tc_010",
+      "query": "Review README.md for installation instructions and requirements.",
+      "expected_intent": "code_qa",
+      "actual_intent": "code_qa",
+      "uncached_latency_ms": 1667,
+      "cached_latency_ms": 317,
+      "cache_hit": true
+    },
+    {
+      "id": "tc_011",
+      "query": "Examine index.d.ts for the TypeScript definition of Options and LimitFunction.",
+      "expected_intent": "code_qa",
+      "actual_intent": "code_qa",
+      "uncached_latency_ms": 1553,
+      "cached_latency_ms": 307,
+      "cache_hit": true
+    },
+    {
+      "id": "tc_012",
+      "query": "How does test.js verify concurrency limits under heavy load?",
+      "expected_intent": "code_qa",
+      "actual_intent": "code_qa",
+      "uncached_latency_ms": 1549,
+      "cached_latency_ms": 365,
+      "cache_hit": true
+    },
+    {
+      "id": "tc_013",
+      "query": "What are the advanced usage examples for batch processing in recipes.md?",
+      "expected_intent": "code_qa",
+      "actual_intent": "code_qa",
+      "uncached_latency_ms": 2372,
+      "cached_latency_ms": 306,
+      "cache_hit": true
+    },
+    {
+      "id": "tc_014",
+      "query": "Explain the generator function and closure structure in index.js.",
+      "expected_intent": "code_qa",
+      "actual_intent": "code_qa",
+      "uncached_latency_ms": 1339,
+      "cached_latency_ms": 317,
+      "cache_hit": true
+    },
+    {
+      "id": "tc_015",
+      "query": "How does index.js handle invalid concurrency arguments such as negative or zero numbers?",
+      "expected_intent": "code_qa",
+      "actual_intent": "code_qa",
+      "uncached_latency_ms": 1463,
+      "cached_latency_ms": 297,
+      "cache_hit": true
+    },
+    {
+      "id": "tc_016",
+      "query": "Triage issue #42 regarding unhandled rejections when clearing the concurrency queue.",
+      "expected_intent": "issue_triage",
+      "actual_intent": "issue_triage",
+      "uncached_latency_ms": 1524,
+      "cached_latency_ms": 287,
+      "cache_hit": true
+    },
+    {
+      "id": "tc_017",
+      "query": "Please triage issue #45 about type definition discrepancies in index.d.ts.",
+      "expected_intent": "issue_triage",
+      "actual_intent": "issue_triage",
+      "uncached_latency_ms": 6260,
+      "cached_latency_ms": 363,
+      "cache_hit": true
+    },
+    {
+      "id": "tc_018",
+      "query": "Triage issue #48 reporting memory leak concerns with lingering promises in queue.",
+      "expected_intent": "issue_triage",
+      "actual_intent": "issue_triage",
+      "uncached_latency_ms": 6290,
+      "cached_latency_ms": 345,
+      "cache_hit": true
+    },
+    {
+      "id": "tc_019",
+      "query": "Review and triage bug report issue #50 where concurrency limit is bypassed under specific race conditions.",
+      "expected_intent": "issue_triage",
+      "actual_intent": "issue_triage",
+      "uncached_latency_ms": 1899,
+      "cached_latency_ms": 287,
+      "cache_hit": true
+    },
+    {
+      "id": "tc_020",
+      "query": "Triage feature request issue #51 to add a pause and resume method.",
+      "expected_intent": "issue_triage",
+      "actual_intent": "issue_triage",
+      "uncached_latency_ms": 2601,
+      "cached_latency_ms": 290,
+      "cache_hit": true
+    },
+    {
+      "id": "tc_021",
+      "query": "Triage issue #55 about documentation clarification in readme.md.",
+      "expected_intent": "issue_triage",
+      "actual_intent": "issue_triage",
+      "uncached_latency_ms": 4073,
+      "cached_latency_ms": 399,
+      "cache_hit": true
+    },
+    {
+      "id": "tc_022",
+      "query": "Please triage bug report issue #58 regarding test failures in test.js on Node 14.",
+      "expected_intent": "issue_triage",
+      "actual_intent": "issue_triage",
+      "uncached_latency_ms": 1830,
+      "cached_latency_ms": 312,
+      "cache_hit": true
+    },
+    {
+      "id": "tc_023",
+      "query": "Triage issue #60 requesting a new recipe in recipes.md for rate limiting API requests.",
+      "expected_intent": "issue_triage",
+      "actual_intent": "issue_triage",
+      "uncached_latency_ms": 1479,
+      "cached_latency_ms": 296,
+      "cache_hit": true
+    },
+    {
+      "id": "tc_024",
+      "query": "Triage issue #62 where TypeScript compilation fails when importing index.d.ts.",
+      "expected_intent": "issue_triage",
+      "actual_intent": "issue_triage",
+      "uncached_latency_ms": 2937,
+      "cached_latency_ms": 285,
+      "cache_hit": true
+    },
+    {
+      "id": "tc_025",
+      "query": "Triage issue #65 regarding performance overhead of queue management in index.js.",
+      "expected_intent": "issue_triage",
+      "actual_intent": "issue_triage",
+      "uncached_latency_ms": 2545,
+      "cached_latency_ms": 308,
+      "cache_hit": true
+    },
+    {
+      "id": "tc_026",
+      "query": "Triage bug report issue #68 about incorrect activeCount calculation on task rejection.",
+      "expected_intent": "issue_triage",
+      "actual_intent": "issue_triage",
+      "uncached_latency_ms": 1704,
+      "cached_latency_ms": 297,
+      "cache_hit": true
+    },
+    {
+      "id": "tc_027",
+      "query": "Triage issue #70 requesting support for AbortSignal in index.js.",
+      "expected_intent": "issue_triage",
+      "actual_intent": "issue_triage",
+      "uncached_latency_ms": 1766,
+      "cached_latency_ms": 294,
+      "cache_hit": true
+    },
+    {
+      "id": "tc_028",
+      "query": "Triage issue #72 concerning outdated examples in readme.md.",
+      "expected_intent": "issue_triage",
+      "actual_intent": "issue_triage",
+      "uncached_latency_ms": 1406,
+      "cached_latency_ms": 298,
+      "cache_hit": true
+    },
+    {
+      "id": "tc_029",
+      "query": "Triage issue #75 reporting missing export types in index.d.ts.",
+      "expected_intent": "issue_triage",
+      "actual_intent": "issue_triage",
+      "uncached_latency_ms": 1402,
+      "cached_latency_ms": 301,
+      "cache_hit": true
+    },
+    {
+      "id": "tc_030",
+      "query": "Triage issue #78 regarding flaky timeout tests in test.js.",
+      "expected_intent": "issue_triage",
+      "actual_intent": "issue_triage",
+      "uncached_latency_ms": 1417,
+      "cached_latency_ms": 286,
+      "cache_hit": true
+    },
+    {
+      "id": "tc_031",
+      "query": "Review pull request #12 which refactors index.js to use modern async/await patterns.",
+      "expected_intent": "pr_review",
+      "actual_intent": "pr_review",
+      "uncached_latency_ms": 2065,
+      "cached_latency_ms": 302,
+      "cache_hit": true
+    },
+    {
+      "id": "tc_032",
+      "query": "Please review PR #14 updating TypeScript definitions in index.d.ts.",
+      "expected_intent": "pr_review",
+      "actual_intent": "pr_review",
+      "uncached_latency_ms": 2235,
+      "cached_latency_ms": 295,
+      "cache_hit": true
+    },
+    {
+      "id": "tc_033",
+      "query": "Review pull request #15 that adds comprehensive unit tests in test.js.",
+      "expected_intent": "pr_review",
+      "actual_intent": "pr_review",
+      "uncached_latency_ms": 2520,
+      "cached_latency_ms": 307,
+      "cache_hit": true
+    },
+    {
+      "id": "tc_034",
+      "query": "Review PR #18 improving documentation and examples in readme.md.",
+      "expected_intent": "pr_review",
+      "actual_intent": "pr_review",
+      "uncached_latency_ms": 2151,
+      "cached_latency_ms": 302,
+      "cache_hit": true
+    },
+    {
+      "id": "tc_035",
+      "query": "Review pull request #20 adding new rate-limiting patterns to recipes.md.",
+      "expected_intent": "pr_review",
+      "actual_intent": "pr_review",
+      "uncached_latency_ms": 3706,
+      "cached_latency_ms": 404,
+      "cache_hit": true
+    },
+    {
+      "id": "tc_036",
+      "query": "Perform code review on PR #22 optimizing queue performance in index.js.",
+      "expected_intent": "pr_review",
+      "actual_intent": "pr_review",
+      "uncached_latency_ms": 1508,
+      "cached_latency_ms": 308,
+      "cache_hit": true
+    },
+    {
+      "id": "tc_037",
+      "query": "Review pull request #25 fixing type exports in index.d.ts.",
+      "expected_intent": "pr_review",
+      "actual_intent": "pr_review",
+      "uncached_latency_ms": 1480,
+      "cached_latency_ms": 296,
+      "cache_hit": true
+    },
+    {
+      "id": "tc_038",
+      "query": "Review PR #28 adding AbortSignal cancellation support in index.js.",
+      "expected_intent": "pr_review",
+      "actual_intent": "pr_review",
+      "uncached_latency_ms": 1377,
+      "cached_latency_ms": 304,
+      "cache_hit": true
+    },
+    {
+      "id": "tc_039",
+      "query": "Review pull request #30 updating test suite robustness in test.js.",
+      "expected_intent": "pr_review",
+      "actual_intent": "pr_review",
+      "uncached_latency_ms": 3842,
+      "cached_latency_ms": 346,
+      "cache_hit": true
+    },
+    {
+      "id": "tc_040",
+      "query": "Review PR #32 cleaning up code formatting and lint rules across index.js.",
+      "expected_intent": "pr_review",
+      "actual_intent": "pr_review",
+      "uncached_latency_ms": 2367,
+      "cached_latency_ms": 306,
+      "cache_hit": true
+    },
+    {
+      "id": "tc_041",
+      "query": "Review pull request #35 enhancing error handling in index.js.",
+      "expected_intent": "pr_review",
+      "actual_intent": "pr_review",
+      "uncached_latency_ms": 5485,
+      "cached_latency_ms": 350,
+      "cache_hit": true
+    },
+    {
+      "id": "tc_042",
+      "query": "Review PR #38 adding strict null checks in index.d.ts.",
+      "expected_intent": "pr_review",
+      "actual_intent": "pr_review",
+      "uncached_latency_ms": 1947,
+      "cached_latency_ms": 300,
+      "cache_hit": true
+    },
+    {
+      "id": "tc_043",
+      "query": "Review pull request #40 improving benchmark tests in test.js.",
+      "expected_intent": "pr_review",
+      "actual_intent": "pr_review",
+      "uncached_latency_ms": 1593,
+      "cached_latency_ms": 294,
+      "cache_hit": true
+    },
+    {
+      "id": "tc_044",
+      "query": "Review PR #42 adding advanced queue recipes in recipes.md.",
+      "expected_intent": "pr_review",
+      "actual_intent": "pr_review",
+      "uncached_latency_ms": 1665,
+      "cached_latency_ms": 284,
+      "cache_hit": true
+    },
+    {
+      "id": "tc_045",
+      "query": "Review pull request #45 updating readme.md with badge updates and installation notes.",
+      "expected_intent": "pr_review",
+      "actual_intent": "pr_review",
+      "uncached_latency_ms": 2178,
+      "cached_latency_ms": 298,
+      "cache_hit": true
+    },
+    {
+      "id": "tc_046",
+      "query": "Review PR #48 optimizing memory allocation in index.js queue.",
+      "expected_intent": "pr_review",
+      "actual_intent": "pr_review",
+      "uncached_latency_ms": 4968,
+      "cached_latency_ms": 354,
+      "cache_hit": true
+    },
+    {
+      "id": "tc_047",
+      "query": "Review pull request #50 adding custom queue class support in index.js.",
+      "expected_intent": "pr_review",
+      "actual_intent": "pr_review",
+      "uncached_latency_ms": 2369,
+      "cached_latency_ms": 311,
+      "cache_hit": true
+    },
+    {
+      "id": "tc_048",
+      "query": "Review PR #52 updating TypeScript definitions for ReadonlyArray in index.d.ts.",
+      "expected_intent": "pr_review",
+      "actual_intent": "pr_review",
+      "uncached_latency_ms": 2043,
+      "cached_latency_ms": 297,
+      "cache_hit": true
+    },
+    {
+      "id": "tc_049",
+      "query": "Review pull request #55 adding concurrency limit edge case tests in test.js.",
+      "expected_intent": "pr_review",
+      "actual_intent": "pr_review",
+      "uncached_latency_ms": 1885,
+      "cached_latency_ms": 303,
+      "cache_hit": true
+    },
+    {
+      "id": "tc_050",
+      "query": "Review PR #58 adding ESM export support in index.js and package configuration.",
+      "expected_intent": "pr_review",
+      "actual_intent": "pr_review",
+      "uncached_latency_ms": 1527,
+      "cached_latency_ms": 303,
+      "cache_hit": true
+    }
+  ]
+}
